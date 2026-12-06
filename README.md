@@ -25,9 +25,6 @@
 
 ## Screenshots
 
-> Add your own screenshots to `docs/screenshots/` using the file names below.
-> To hide a missing picture, delete its `<td>` block.
-
 <table>
   <tr>
     <td align="center"><img src="docs/screenshots/home.png" width="220"><br><sub>Home</sub></td>
@@ -46,6 +43,7 @@
 ## Features
 
 **Listening**
+
 - Search YouTube with live suggestions and play the audio of any result
 - Background playback with a media notification: previous, play/pause, next and a close button
 - Lock screen and headset controls (1 click = play/pause, 2 = next, 3 = previous)
@@ -57,6 +55,7 @@
 - Share a YouTube link from any app to play it in MUSICO
 
 **Library**
+
 - Favorites and unlimited playlists with drag-to-reorder
 - Playback from a playlist stays inside that playlist
 - **Import a YouTube playlist** (or Mix) by pasting its link
@@ -64,11 +63,13 @@
 - **Backup & restore** of playlists, favorites, history and search history to a file
 
 **Music on your phone**
+
 - Scans the music stored on the device (songs, albums, artists) with album art
 - Search, play, shuffle, and arrange your own order
 - Works together with favorites, playlists and the queue
 
 **Design**
+
 - Dark, YouTube Music inspired interface
 - Home with Quick picks, Listen again, mood chips and genre sections
 - Artist pages, album-art tinted player screen
@@ -82,8 +83,7 @@
 3. If Android asks, allow your browser or file manager to install apps from this source. Review any security warnings before proceeding.
 4. Open MUSICO. To play music stored on your phone, open **Library → Device** and allow access when asked.
 
-**Requirements:** Android 5.0 or newer and an internet connection for YouTube songs. Tested on Android 12.
----
+## **Requirements:** Android 5.0 or newer and an internet connection for YouTube songs. Tested on Android 12.
 
 ## Build from source
 
@@ -143,11 +143,11 @@ android/app/src/main/
 
 ## Permissions
 
-| Permission | Why |
-|---|---|
-| `INTERNET` | Search and stream from YouTube |
-| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_MEDIA_PLAYBACK`, `WAKE_LOCK` | Keep playing in the background |
-| `READ_MEDIA_AUDIO` / `READ_EXTERNAL_STORAGE` (up to Android 12) | Read the music files on your phone (asked only when you open **Library → Device**) |
+| Permission                                                             | Why                                                                                |
+| ---------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
+| `INTERNET`                                                             | Search and stream from YouTube                                                     |
+| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_MEDIA_PLAYBACK`, `WAKE_LOCK` | Keep playing in the background                                                     |
+| `READ_MEDIA_AUDIO` / `READ_EXTERNAL_STORAGE` (up to Android 12)        | Read the music files on your phone (asked only when you open **Library → Device**) |
 
 ---
 
@@ -164,13 +164,13 @@ Restoring only adds data; nothing that is already in the app is removed.
 
 ## Troubleshooting
 
-| Problem | What to do |
-|---|---|
-| Songs stop loading | YouTube changes often. Run `flutter pub upgrade youtube_explode_dart`, rebuild, and try again |
-| Notification has no buttons in a release build | Make sure `android/app/src/main/res/raw/keep.xml` exists, then run `flutter clean` and rebuild |
-| Imported playlist is incomplete | Normal playlists import the first ~100 songs through the page fallback, Mixes about 25 |
-| Music on the phone is missing | Only files marked as music and longer than 30 seconds are listed. Pull down in **Device** to scan again |
-| Notification does not go away | Pause the song and tap the ✕ button (it also closes the app window) |
+| Problem                                        | What to do                                                                                              |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| Songs stop loading                             | YouTube changes often. Run `flutter pub upgrade youtube_explode_dart`, rebuild, and try again           |
+| Notification has no buttons in a release build | Make sure `android/app/src/main/res/raw/keep.xml` exists, then run `flutter clean` and rebuild          |
+| Imported playlist is incomplete                | Normal playlists import the first ~100 songs through the page fallback, Mixes about 25                  |
+| Music on the phone is missing                  | Only files marked as music and longer than 30 seconds are listed. Pull down in **Device** to scan again |
+| Notification does not go away                  | Pause the song and tap the ✕ button (it also closes the app window)                                     |
 
 ---
 
