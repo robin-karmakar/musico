@@ -77,13 +77,12 @@
 
 ## Download and install
 
-1. Open the **[latest release](https://github.com/robin-karmakar/musico/releases/latest)** and download `MUSICO.apk`.
-2. Open the file on your phone. If Android asks, allow **Install unknown apps** for your browser or file manager.
-3. If Play Protect shows a warning, choose **Install anyway** (the app is not distributed through the Play Store).
+1. Open the [latest release](https://github.com/robin-karmakar/musico/releases/latest) and download `MUSICO.apk`.
+2. Open the downloaded APK file on your Android phone.
+3. If Android asks, allow your browser or file manager to install apps from this source. Review any security warnings before proceeding.
 4. Open MUSICO. To play music stored on your phone, open **Library → Device** and allow access when asked.
 
-Requirements: Android 5.0 or newer and an internet connection for YouTube songs. Tested on Android 12.
-
+**Requirements:** Android 5.0 or newer and an internet connection for YouTube songs. Tested on Android 12.
 ---
 
 ## Build from source
@@ -198,4 +197,4 @@ The app does not host, store or distribute any media. It plays content that is p
 
 ## License
 
-Add a license file (for example MIT) from GitHub: **Add file → Create new file → name it `LICENSE`** and choose a template.
+No license has been specified yet. All rights reserved.
